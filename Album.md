@@ -7,7 +7,7 @@
 - String: The name of the artist
 
 ### self.tracks
-- Array of Track Objects: An array of all *available* tracks
+- Array of [Track Objects](https://github.com/RustyRin/bandcamp-api/wiki/Track#track-elements): An array of all *available* tracks
 
 ### self.art_url
 - String: URL link to the album art

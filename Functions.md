@@ -6,7 +6,7 @@
 ## `get_track(track_url: String)`
 - Returns a [track object](https://github.com/RustyRin/bandcamp-api/wiki/Bandcamp-api-Objects#track) from a given track URL
 
-## `get_artist(artist_urlL String)`
+## `get_artist(artist_url: String)`
 - Returns a [artist object](https://github.com/RustyRin/bandcamp-api/wiki/Bandcamp-api-Objects#artist) for a given artist URL. Should also work if given an album or track URL
 
 ## `get_label(label_url: String)`

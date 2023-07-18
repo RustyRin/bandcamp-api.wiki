@@ -1,16 +1,45 @@
 # Functions
 
-## `get_album(album_url: String)`
-- Returns an [album object](https://github.com/RustyRin/bandcamp-api/wiki/Bandcamp-api-Objects#album) from a given album URL
+## `get_album(...)`
+Arguments:
+- `album_url`: If supplied with a URL it will do a *fuzzy search* for the album. This might return bad results if used.
+    - Type: `str`
+- `album_id` and `artist_id`: To both be used in conjunction with one another. This plugs the IDs right into the API. This is faster than using URL.
+    - Type: `int` or `str`
 
-## `get_track(track_url: String)`
-- Returns a [track object](https://github.com/RustyRin/bandcamp-api/wiki/Bandcamp-api-Objects#track) from a given track URL
+Returns:
+- [Album object](https://github.com/RustyRin/bandcamp-api/wiki/Bandcamp-api-Objects#album)
 
-## `get_artist(artist_url: String)`
-- Returns a [artist object](https://github.com/RustyRin/bandcamp-api/wiki/Bandcamp-api-Objects#artist) for a given artist URL. Should also work if given an album or track URL
+## `get_track(...)`
+Arguments:
+- `track_url`: If supplied with a URL it will do a *fuzzy search* for the track. This might return bad results if used.
+    - Type: `str`
+- `track_id` and `artist_id`: To both be used in conjunction with one another. This plugs the IDs right into the API. It is faster than using URL.
+    - Type: `int` or `int`
 
-## `get_label(label_url: String)`
-- Returns a [label object](https://github.com/RustyRin/bandcamp-api/wiki/Bandcamp-api-Objects#label) for a given record label URL
+Returns:
+- [Track object](https://github.com/RustyRin/bandcamp-api/wiki/Bandcamp-api-Objects#track)
+
+## `get_artist(...)`
+Arguments:
+- `artist_url`: If supplied with a URL it will perform a *fuzzy search* for the artist. This might return bad results if used.
+    - Type: `str`
+- `artist_id`: Plugs the ID into the API. This is faster than using URL
+    - Type: `int` or `str`
+
+Returns:
+- [Artist object](https://github.com/RustyRin/bandcamp-api/wiki/Bandcamp-api-Objects#artist) 
+- [Label object](https://github.com/RustyRin/bandcamp-api/wiki/Bandcamp-api-Objects#label).  This also returns a label because I see this function sort of a catch all.
+
+## `get_label(...)`
+Arguments:
+- `label_url`: If supplied with a URL it will perform a *fuzzy search* for the label. This might return bad results if used.
+    - Type: `str`
+- `label_id`: Plugs the ID into the API. This is faster than using URL.
+    - Type: `int` or `str`
+
+Returns:
+- [Label object](https://github.com/RustyRin/bandcamp-api/wiki/Bandcamp-api-Objects#label)
 
 ## `daily_latest(num_to_get: Int)`
 - Returns a list of URLs to the latest Bandcamp Daily articles
